@@ -1,0 +1,151 @@
+- generic [ref=e2]:
+  - complementary [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e5]: 问
+      - generic [ref=e6]: 祈飞后台 · 问数与知识共建
+    - navigation "主导航" [ref=e7]:
+      - list [ref=e8]:
+        - listitem [ref=e9]:
+          - generic [ref=e10]: 使用
+          - list [ref=e11]:
+            - listitem [ref=e12]:
+              - button "问数" [ref=e13] [cursor=pointer]
+            - listitem [ref=e17]:
+              - button "问答历史" [ref=e18] [cursor=pointer]
+            - listitem [ref=e23]:
+              - button "知识库" [ref=e24] [cursor=pointer]
+        - listitem [ref=e30]:
+          - generic [ref=e31]: 协作
+          - list:
+            - listitem
+            - listitem
+        - listitem [ref=e32]:
+          - generic [ref=e33]: 治理
+          - list:
+            - listitem
+        - listitem [ref=e34]:
+          - generic [ref=e35]: 分析
+          - list:
+            - listitem
+    - generic [ref=e36]: 受控演示 · 演示数据
+  - generic [ref=e37]:
+    - banner [ref=e38]:
+      - generic [ref=e39]:
+        - generic [ref=e40]: 问数
+        - generic [ref=e41]: /
+        - generic [ref=e42]: 业务用户
+      - generic [ref=e43]:
+        - combobox "切换角色" [ref=e45] [cursor=pointer]:
+          - option "业务用户" [selected]
+          - option "数据分析师"
+          - option "领域专家"
+          - option "知识审核人"
+          - option "管理员 / 产品"
+        - combobox "切换界面状态" [ref=e47] [cursor=pointer]:
+          - option "正常数据" [selected]
+          - option "加载中"
+          - option "空数据"
+          - option "无匹配结果"
+          - option "加载失败"
+        - generic [ref=e48]:
+          - generic [ref=e49]: 李
+          - generic [ref=e50]: 李运营
+    - main [ref=e51]:
+      - generic [ref=e52]:
+        - generic [ref=e53]:
+          - generic [ref=e54]:
+            - heading "问数" [level=1] [ref=e55]
+            - paragraph [ref=e56]: 用自然语言查询业务数据，答案可追溯到数据结果与知识依据
+          - button "新建会话" [ref=e58] [cursor=pointer]
+        - generic [ref=e61]:
+          - combobox "项目" [ref=e63] [cursor=pointer]:
+            - option "商品项目A" [selected]
+            - option "投放项目B"
+            - option "品牌项目C"
+          - combobox "店铺" [ref=e65] [cursor=pointer]:
+            - option "主推店铺（有权限）" [selected]
+            - option "对比店铺（有权限）"
+          - combobox "时间范围" [ref=e67] [cursor=pointer]:
+            - option "近 7 天" [selected]
+            - option "近 30 天"
+            - option "自然周（上周）"
+            - option "自定义"
+          - combobox "GMV口径" [ref=e69] [cursor=pointer]:
+            - option "GMV 口径：每次询问" [selected]
+            - option "GMV 口径：含平台优惠"
+            - option "GMV 口径：不含平台优惠"
+          - generic [ref=e70]: GMV 是否含平台优惠按每次问题确认
+        - generic [ref=e72]:
+          - generic [ref=e74]:
+            - generic [ref=e75]: 上周 GMV 下降的原因是什么？
+            - article [ref=e78]:
+              - generic [ref=e79]:
+                - generic [ref=e80]: 回答
+                - generic [ref=e81]:
+                  - generic [ref=e82]: 部分可回答
+                  - generic [ref=e83]: 演示数据
+              - generic [ref=e84]:
+                - paragraph [ref=e85]: 上周销量下降 12%、转化率基本持平，下降主要体现在部分款式；原因暂无法仅由数据确认，判断部分已升级专家。
+                - generic [ref=e86]:
+                  - generic [ref=e87]: 关键数据
+                  - generic [ref=e88]:
+                    - generic [ref=e89]:
+                      - generic [ref=e90]: 销量
+                      - generic [ref=e91]: "-12%"
+                      - generic [ref=e92]: 较上一周
+                      - generic [ref=e93]:
+                        - generic [ref=e94]: 支付件数
+                        - generic [ref=e95]: 更新至 08-04
+                    - generic [ref=e96]:
+                      - generic [ref=e97]: 转化率
+                      - generic [ref=e98]: 3.2%
+                      - generic [ref=e99]: 较上一周持平
+                      - generic [ref=e100]:
+                        - generic [ref=e101]: 支付人数 / 访客数
+                        - generic [ref=e102]: 更新至 08-04
+                    - generic [ref=e103]:
+                      - generic [ref=e104]: 退款率
+                      - generic [ref=e105]: 4.1%
+                      - generic [ref=e106]: 较上一周 +0.6 个百分点
+                      - generic [ref=e107]:
+                        - generic [ref=e108]: 预估口径，未完全成熟
+                        - generic [ref=e109]: 更新至 08-04
+                    - generic [ref=e110]:
+                      - generic [ref=e111]: 曝光
+                      - generic [ref=e112]: +1%
+                      - generic [ref=e113]: 较上一周
+                      - generic [ref=e114]:
+                        - generic [ref=e115]: 商品曝光
+                        - generic [ref=e116]: 更新至 08-04
+                - generic [ref=e117]:
+                  - generic [ref=e118]: 查询条件
+                  - generic [ref=e119]:
+                    - generic [ref=e120]: 商品项目A
+                    - generic [ref=e121]: 主推店铺
+                    - generic [ref=e122]: 近 7 天
+                    - generic [ref=e123]: 商品维度
+                - generic [ref=e124]:
+                  - generic [ref=e125]: 指标口径
+                  - paragraph [ref=e126]: GMV 按【不含平台优惠】统计；销量为支付件数；退款率为预估口径，需区分发货前与发货后。
+                - generic [ref=e127]:
+                  - generic [ref=e128]: 知识依据
+                  - generic [ref=e129]:
+                    - button "GMV 口径（通用知识 v3）" [ref=e130] [cursor=pointer]
+                    - button "实付金额公式（通用知识 v1）" [ref=e131] [cursor=pointer]
+                - generic [ref=e132]:
+                  - generic [ref=e133]: 数据状态
+                  - generic [ref=e134]:
+                    - generic [ref=e135]: 退款为预估，数据更新至 2026-08-04
+                    - generic [ref=e137]: 演示数据
+              - generic [ref=e138]:
+                - button "复制答案" [ref=e139] [cursor=pointer]
+                - button "追问" [ref=e140] [cursor=pointer]
+                - button "有问题？" [ref=e141] [cursor=pointer]
+                - generic [ref=e142]: 基于经营数据与已发布知识生成
+          - generic [ref=e143]:
+            - generic [ref=e144]:
+              - textbox "输入业务问题，例如：近 7 天销量前 10 的款式有哪些？" [ref=e145]
+              - button "提问" [ref=e146] [cursor=pointer]
+            - generic [ref=e147]:
+              - button "上周 GMV 下降的原因是什么？" [ref=e148] [cursor=pointer]
+              - button "近 7 天销量前 10 的款式有哪些？" [ref=e149] [cursor=pointer]

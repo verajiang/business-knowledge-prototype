@@ -49,15 +49,15 @@ const data = {
     { id: 'q9', text: '新品能不能按近 30 天均值判断？', scope: '品牌A · 3 家店铺', domain: '商品', time: '2026-07-31 09:08', answerState: '已回答', feedback: null }
   ],
   feedback: [
-    { id: 'f1', questionId: 'q2', question: '近 7 天销量前 10 的款式有哪些？', text: '这个数好像不对', asker: '李运营', category: '口径错误', state: '处理中', domain: '商品', time: '2026-08-05 09:12',
+    { id: 'f1', questionId: 'q2', question: '近 7 天销量前 10 的款式有哪些？', text: '这个数好像不对', asker: '李运营', category: '口径错误', state: '已收到', domain: '商品', time: '2026-08-05 09:12', handling: 'human', humanReason: '自动重查后未发现分页、时间或对象异常，但用户未说明差异值，需人工确认是否继续追问。', aiBasis: '已按原查询条件重查；数据更新正常、分页完整，无法从反馈原文定位具体差异。',
       originalAnswer: { conclusion: '近 7 天销量前 10 的款式已按支付件数返回，第一名款式销量 1,280 件。', conditions: ['品牌A · 3 家店铺', '近 7 天', '商品维度'], keyData: '前 3 名：款式甲 1,280 件 / 款式乙 1,146 件 / 款式丙 1,032 件', scope: '销量 = 支付件数（未剔除发货后退款）', dataStatus: '数据更新至 08-04，分页完整' } },
-    { id: 'f2', questionId: 'q8', question: '这款商品的退款率是多少？', text: '退款要区分发货前后', asker: '王商品', category: '规则缺失', state: '已更新', domain: '商品', time: '2026-08-01 15:30',
+    { id: 'f2', questionId: 'q8', question: '这款商品的退款率是多少？', text: '退款要区分发货前后', asker: '王商品', category: '规则缺失', state: '已更新', domain: '商品', time: '2026-08-01 15:30', handling: 'ai', aiAction: '已修正回答并生成待审核候选知识', aiBasis: '反馈明确指出原回答未区分发货前与发货后退款，与原回答摘要可直接比对。', aiTime: '2026-08-01 15:31', audited: true,
       originalAnswer: { conclusion: '该商品近 30 天退款率为 6.8%。', conditions: ['品牌A · 主推店铺A1', '近 30 天', '商品维度'], keyData: '退款率 6.8%（未拆分发货前 / 发货后）', scope: '退款率 = 退款订单数 / 支付订单数，未区分发货前后', dataStatus: '退款为预估口径，成熟度不足' } },
-    { id: 'f3', questionId: 'q6', question: '下周是否继续主推这款商品？', text: '之前的数据口径和我们线下不一样', asker: '陈直播', category: '口径错误', state: '已收到', domain: '商品', time: '2026-08-02 17:40',
+    { id: 'f3', questionId: 'q6', question: '下周是否继续主推这款商品？', text: '之前的数据口径和我们线下不一样', asker: '陈直播', category: '口径错误', state: '已收到', domain: '商品', time: '2026-08-02 17:40', handling: 'human', humanReason: '反馈引入了当前系统中不存在的线下口径，无法仅根据对话自证。', aiBasis: '已核对当前 GMV、实付和退款口径；线下口径的分子、分母与范围未提供。',
       originalAnswer: { conclusion: '已返回销量、转化率与退款率数据；是否继续主推需专家判断（已升级专家）。', conditions: ['品牌A · 主推店铺A1', '近 14 天', '商品维度'], keyData: '销量 -12% / 转化率 3.2% / 退款率 4.1%', scope: 'GMV 按不含平台优惠统计；实付 = GMV - 退款；未与线下口径核对', dataStatus: '数据更新至 08-04，退款为预估' } },
-    { id: 'f4', questionId: 'q3', question: '实付金额的口径是什么？', text: '应该不含平台优惠', asker: '李运营', category: '口径错误', state: '已沉淀', domain: '商品', time: '2026-08-04 16:50',
+    { id: 'f4', questionId: 'q3', question: '实付金额的口径是什么？', text: '应该不含平台优惠', asker: '李运营', category: '口径错误', state: '已沉淀', domain: '商品', time: '2026-08-04 16:50', handling: 'ai', aiAction: '已按正式知识修正回答，关联既有口径知识', aiBasis: '原回答未确认是否含平台优惠，正式知识已规定查询前必须确认。', aiTime: '2026-08-04 16:51', audited: false,
       originalAnswer: { conclusion: '实付金额 = 支付 GMV - 退款（未明确是否含平台优惠）。', conditions: ['品牌A · 3 家店铺', '近 30 天', '实付口径'], keyData: '示例：支付 GMV 12,600 元 - 退款 400 元 = 实付 12,200 元', scope: '实付 = 所选 GMV 口径 - 同口径退款；本次未确认是否含平台优惠', dataStatus: '数据更新至 08-04' } },
-    { id: 'f5', questionId: 'q5', question: '竞品同类目近 30 天销售情况', text: '这个数据一直查不到', asker: '张数据', category: '数据错误', state: '已收到', domain: '竞品', time: '2026-08-03 11:25',
+    { id: 'f5', questionId: 'q5', question: '竞品同类目近 30 天销售情况', text: '这个数据一直查不到', asker: '张数据', category: '数据错误', state: '已更新', domain: '竞品', time: '2026-08-03 11:25', handling: 'ai', aiAction: '已合并至数据缺口“竞品同款销售数据缺失”', aiBasis: '原回答的数据状态已明确为空结果，且数据源未覆盖，无需业务判断。', aiTime: '2026-08-03 11:26', audited: false,
       originalAnswer: { conclusion: '无法返回：竞品同款销售数据当前数据源未覆盖，已记录为数据缺口。', conditions: ['品牌A · 3 家店铺', '近 30 天', '竞品维度'], keyData: '无返回数据（空结果）', scope: '竞品销量口径待定义', dataStatus: '空结果，接口返回无数据' } }
   ],
   candidates: [
@@ -415,7 +415,7 @@ function openHistoryDetail(id) {
         <div class="qj-alert__content"><div class="qj-alert__title">反馈处理状态：${r.feedback.status}</div>
         <div class="qj-alert__description">反馈内容：${r.feedback.text || '未填写说明'}</div></div></div>
         <div class="qj-description">
-          <div class="qj-description__item"><span class="qj-description__label">处理进展</span><span class="qj-description__value">${r.feedback.status === '处理中' ? '后台正在分类确认，完成后会更新状态' : r.feedback.status === '已收到' ? '已收到，等待处理' : r.feedback.status === '已沉淀' ? '已提炼为知识并发布' : r.feedback.status === '已更新' ? '已根据反馈更新答案或记录缺口' : '无法复现，已关闭'}</span></div>
+          <div class="qj-description__item"><span class="qj-description__label">处理进展</span><span class="qj-description__value">${r.feedback.status === '处理中' ? '已完成反馈分流，等待后续处理或知识审核' : r.feedback.status === '已收到' ? '系统正在核验；如证据不足将转人工例外' : r.feedback.status === '已沉淀' ? '已提炼为知识并发布' : r.feedback.status === '已更新' ? '已根据反馈更新答案或记录缺口' : '无法复现，已关闭'}</span></div>
         </div>`
     : `<div class="qj-alert alert--info"><svg class="qj-icon qj-alert__icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M10 6v5M10 14.2v.1"/></svg>
         <div class="qj-alert__content"><div class="qj-alert__title">该问题没有反馈</div>
@@ -506,27 +506,44 @@ function renderFeedback() {
   const ct = $('#fbCategory').value;
   const dm = $('#fbDomain').value;
   const rows = data.feedback.filter((f) => {
+    if (f.handling !== 'human') return false;
     if (st !== '全部状态' && f.state !== st) return false;
     if (ct !== '全部分类' && f.category !== ct) return false;
     if (dm !== '全部业务域' && f.domain !== dm) return false;
     return true;
   });
-  $('#fbPendingCount').textContent = data.feedback.filter((f) => f.state === '已收到' || f.state === '处理中').length;
+  $('#fbPendingCount').textContent = data.feedback.filter((f) => f.handling === 'human').length;
+  $('#fbPendingTabCount').textContent = data.feedback.filter((f) => f.handling === 'human').length;
   $('#fbTbody').innerHTML = rows.map((f) => `
     <tr>
       <td><span class="cell-strong cell-ellipsis">${f.text}</span><div><span class="qj-tag qj-tag--xs qj-tag--neutral">${f.domain}</span></div></td>
       <td class="cell-ellipsis">${f.question}</td>
       <td>${f.asker}</td>
       <td>${tag(f.category, CATEGORY_TAG[f.category] || 'neutral')}</td>
+      <td class="cell-ellipsis">${f.humanReason || '需要人工判断'}</td>
       <td>${tag(f.state, FEEDBACK_TAG[f.state][0])}</td>
-      <td class="qj-table__actions">${f.state === '已收到' || f.state === '处理中'
-        ? `<button class="qj-button qj-button--text qj-button--sm" data-fb-open="${f.id}">处理</button>`
-        : `<button class="qj-button qj-button--text qj-button--sm" data-fb-view="${f.id}">查看</button>`}</td>
+      <td class="qj-table__actions"><button class="qj-button qj-button--text qj-button--sm" data-fb-open="${f.id}">处理例外</button></td>
+    </tr>`).join('');
+}
+function renderAiFeedback() {
+  const rows = data.feedback.filter((f) => f.handling === 'ai');
+  $('#fbAiCount').textContent = rows.length;
+  $('#fbAiTbody').innerHTML = rows.map((f) => `
+    <tr>
+      <td><span class="cell-strong cell-ellipsis">${f.text}</span><div><span class="qj-tag qj-tag--xs qj-tag--neutral">${f.domain}</span></div></td>
+      <td>${tag(f.category, CATEGORY_TAG[f.category] || 'neutral')}</td>
+      <td class="cell-ellipsis">${f.aiAction || '已自动分流'}</td>
+      <td>${tag(f.state, FEEDBACK_TAG[f.state][0])}</td>
+      <td>${f.audited ? tag('已抽查', 'success') : tag('未抽查', 'neutral')}</td>
+      <td class="qj-table__actions">
+        <button class="qj-button qj-button--text qj-button--sm" data-fb-view="${f.id}">抽查</button>
+        <button class="qj-button qj-button--text qj-button--sm" data-fb-recheck="${f.id}">转人工</button>
+      </td>
     </tr>`).join('');
 }
 function feedbackTimelineHtml(f) {
   const steps = [{ title: '已收到', meta: f.time }];
-  if (f.state === '处理中' || f.state === '已更新' || f.state === '已沉淀') steps.push({ title: '处理中', meta: '后台分类确认中' });
+  if (f.state === '处理中' || f.state === '已更新' || f.state === '已沉淀') steps.push({ title: '处理中', meta: f.handling === 'ai' ? `AI 核验并自动分流·${f.aiTime || f.time}` : '人工例外处理中' });
   if (f.state === '已更新') steps.push({ title: '已更新', meta: '已按反馈更新答案或记录数据缺口' });
   if (f.state === '已沉淀') steps.push({ title: '已沉淀', meta: '已提炼为知识并经审核发布' });
   if (f.state === '无法复现') steps.push({ title: '无法复现', meta: '已关闭并保留记录，再次出现会重新进入处理' });
@@ -552,16 +569,23 @@ function openFeedbackView(id) {
     <div class="qj-description">
       <div class="qj-description__item"><span class="qj-description__label">关联问题</span><span class="qj-description__value">${f.question}</span></div>
       <div class="qj-description__item"><span class="qj-description__label">提问人</span><span class="qj-description__value">${f.asker}</span></div>
-      <div class="qj-description__item"><span class="qj-description__label">确认分类</span><span class="qj-description__value">${tag(f.category, CATEGORY_TAG[f.category] || 'neutral')}</span></div>
+      <div class="qj-description__item"><span class="qj-description__label">${f.handling === 'ai' ? 'AI 分类' : '确认分类'}</span><span class="qj-description__value">${tag(f.category, CATEGORY_TAG[f.category] || 'neutral')}</span></div>
       <div class="qj-description__item"><span class="qj-description__label">当前状态</span><span class="qj-description__value">${tag(f.state, FEEDBACK_TAG[f.state][0])}</span></div>
     </div>
     <div class="qj-field"><span class="qj-field__label">用户反馈原文</span><blockquote class="source-quote">${f.text}</blockquote></div>
+    ${f.handling === 'ai' ? `<div class="qj-alert alert--info"><svg class="qj-icon qj-alert__icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="10" cy="10" r="7"/><path d="M10 8v5M10 6.5v.1"/></svg>
+      <div class="qj-alert__content"><div class="qj-alert__title">AI 处理依据</div><div class="qj-alert__description">${f.aiBasis || '已根据对话上下文与系统记录完成核验。'}</div></div></div>
+      <div class="qj-field"><span class="qj-field__label">AI 执行动作</span><p>${f.aiAction || '已自动分流'}</p></div>` : ''}
     <div class="qj-field"><span class="qj-field__label">原始回答摘要</span>${answerSummaryHtml(f.originalAnswer)}</div>
     <div class="qj-field"><span class="qj-field__label">处理进展</span><ul class="qj-timeline">${feedbackTimelineHtml(f)}</ul></div>
     <div class="qj-alert alert--info"><svg class="qj-icon qj-alert__icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="10" cy="10" r="7"/><path d="M10 8v5M10 6.5v.1"/></svg>
       <div class="qj-alert__content"><div class="qj-alert__title">关联回答</div>
       <div class="qj-alert__description">可通过下方按钮回到问数页查看该问题的完整答案卡片（结论、数据、口径与依据）。</div></div></div>`;
   openDrawer('drFeedbackView');
+  if (f.handling === 'ai' && !f.audited) {
+    f.audited = true;
+    renderAiFeedback();
+  }
 }
 function openFeedbackHandle(id) {
   const f = data.feedback.find((x) => x.id === id);
@@ -573,9 +597,11 @@ function openFeedbackHandle(id) {
     <div class="qj-description">
       <div class="qj-description__item"><span class="qj-description__label">关联问题</span><span class="qj-description__value">${f.question}</span></div>
       <div class="qj-description__item"><span class="qj-description__label">提问人</span><span class="qj-description__value">${f.asker}</span></div>
-      <div class="qj-description__item"><span class="qj-description__label">预分类</span><span class="qj-description__value">${tag(f.category, CATEGORY_TAG[f.category] || 'neutral')}（系统预判，请确认）</span></div>
+      <div class="qj-description__item"><span class="qj-description__label">AI 建议分类</span><span class="qj-description__value">${tag(f.category, CATEGORY_TAG[f.category] || 'neutral')}</span></div>
     </div>
     <div class="qj-field"><span class="qj-field__label">用户反馈原文</span><blockquote class="source-quote">${f.text}</blockquote></div>
+    <div class="qj-alert alert--warning"><svg class="qj-icon qj-alert__icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M10 6v5M10 14.2v.1"/></svg>
+      <div class="qj-alert__content"><div class="qj-alert__title">转人工原因</div><div class="qj-alert__description">${f.humanReason || '证据不足或存在冲突，需人工判断。'}</div></div></div>
     <div class="qj-field"><span class="qj-field__label">原始回答摘要</span>
       ${answerSummaryHtml(f.originalAnswer)}
       <span class="qj-field__help">请对照反馈原文核对结论、数据值和口径；差异落在数据、口径还是规则，决定分类和处理路径。</span></div>
@@ -622,6 +648,7 @@ function submitFeedbackHandle() {
   const note = $('#fhNote').value.trim();
   if (v === '数据错误') {
     f.state = '已更新';
+    f.handling = 'closed';
     data.gaps.unshift({ id: 'g' + Date.now(), desc: note || '数据源排查：' + f.text, domain: f.domain, questions: 1, state: '待排期', time: now().slice(0, 10) });
     closeDrawer('drFeedbackHandle');
     toast('已记录数据缺口，将进入迭代排期');
@@ -629,16 +656,19 @@ function submitFeedbackHandle() {
     const content = ($('#fhCandidate') || {}).value || f.text;
     data.candidates.unshift({ id: 'c' + Date.now(), content, source: '用户纠错', quote: f.text, domain: f.domain, scope: ($('#fhScope') || {}).value || '岗位知识', type: v === '口径错误' ? '指标口径' : '分析规则', state: '待审核', proposer: f.asker, time: now(), conditions: [], exceptions: [] });
     f.state = '处理中';
+    f.handling = 'closed';
     closeDrawer('drFeedbackHandle');
     toast('已生成待审核候选知识');
   } else if (v === '表达不清') {
     f.state = '已更新';
+    f.handling = 'closed';
     closeDrawer('drFeedbackHandle');
     toast('已回复提问人');
   } else {
     confirmDialog({ title: '关闭反馈', desc: '确认无法复现后，该反馈将关闭并保留记录；如后续再次出现会重新进入处理。', okText: '确认关闭' }, (ok) => {
       if (ok) {
         f.state = '无法复现';
+        f.handling = 'closed';
         closeDrawer('drFeedbackHandle');
         toast('反馈已关闭并保留记录', 'warning');
       }
@@ -646,6 +676,7 @@ function submitFeedbackHandle() {
     return;
   }
   renderFeedback();
+  renderAiFeedback();
   renderGaps();
   renderCandidates();
   if (f.questionId) {
@@ -1102,7 +1133,7 @@ function bind() {
     $$('[data-card-feedback]').forEach((el) => { el.hidden = false; });
     const q1 = data.history.find((x) => x.id === 'q1');
     if (q1) { q1.feedback = { status: '处理中', text: text || '未填写说明' }; renderHistory(); }
-    data.feedback.unshift({ id: 'f' + Date.now(), questionId: 'q1', question: '上周 GMV 下降的原因是什么？', text: text || '未填写说明', asker: '李运营', category: '口径错误', state: '处理中', domain: '商品', time: now() });
+    data.feedback.unshift({ id: 'f' + Date.now(), questionId: 'q1', question: '上周 GMV 下降的原因是什么？', text: text || '未填写说明', asker: '李运营', category: '表达不清', state: '已收到', domain: '商品', time: now(), handling: 'human', humanReason: '用户未指明有异议的结论、数值或口径，AI 无法仅根据当前对话定位差异。', aiBasis: '已检查原回答查询条件与数据状态，未发现可直接自证的错误。' });
     renderFeedback();
     toast('已收到，处理中');
     $('#fbText').value = '';
@@ -1193,6 +1224,20 @@ function bind() {
     if (btn) openFeedbackHandle(btn.dataset.fbOpen);
     const view = e.target.closest('[data-fb-view]');
     if (view) openFeedbackView(view.dataset.fbView);
+  });
+  $('#fbAiTbody').addEventListener('click', (e) => {
+    const view = e.target.closest('[data-fb-view]');
+    if (view) openFeedbackView(view.dataset.fbView);
+    const recheck = e.target.closest('[data-fb-recheck]');
+    if (recheck) {
+      const f = data.feedback.find((x) => x.id === recheck.dataset.fbRecheck);
+      if (!f) return;
+      f.handling = 'human';
+      f.humanReason = '抽查人员要求重新复核 AI 处理结果。';
+      renderFeedback();
+      renderAiFeedback();
+      toast('已转入需人工确认队列', 'warning');
+    }
   });
   $('#fbHandleSubmit').addEventListener('click', submitFeedbackHandle);
   $('#drFvViewCard').addEventListener('click', () => {
@@ -1299,6 +1344,7 @@ document.addEventListener('DOMContentLoaded', () => {
   renderHistory();
   renderKnowledge();
   renderFeedback();
+  renderAiFeedback();
   renderMetrics();
   renderCandidates();
   renderPublished();
